@@ -1,0 +1,15 @@
+# ---- Train / test (code/) ----
+# Install a CUDA-matched torch first if needed, e.g.:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu124
+torch
+transformers>=4.45
+peft
+accelerate
+sacrebleu
+
+# ---- Human–AI study statistics (human_ai_study/scripts/) ----
+numpy
+pandas
+scipy
+statsmodels
+pingouin
